@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>YouMic</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>YouMic</h1>
+      <span id="status" class="status idle">idle</span>
+    </header>
+
+    <section id="permission-gate" hidden>
+      <p>Grant microphone permission once so device names are visible. Audio is not recorded — this only unlocks the device list. Opens a setup tab.</p>
+      <button id="grant">Open setup tab</button>
+    </section>
+
+    <section id="controls">
+      <label for="device">Send YouTube audio to:</label>
+      <select id="device"></select>
+      <button id="refresh" class="link" title="Refresh device list">refresh</button>
+
+      <label class="checkbox">
+        <input type="checkbox" id="monitor" checked />
+        Also play locally (so I still hear it)
+      </label>
+
+      <button id="toggle" class="primary">Start</button>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>YouMic — grant device access</title>
+    <link rel="stylesheet" href="popup.css" />
+    <style>
+      body { width: auto; max-width: 480px; margin: 24px auto; padding: 24px; }
+      h1 { font-size: 18px; margin-bottom: 8px; }
+      p { color: var(--muted); line-height: 1.5; }
+      #grant { width: 100%; padding: 10px 14px; font-size: 14px; }
+      .ok { color: #2ea044; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <h1>Grant device access</h1>
+    <p>
+      Click the button below, then accept the microphone permission prompt
+      Chrome will show. YouMic only uses this permission to read the names of
+      your audio output devices — no microphone audio is recorded or sent
+      anywhere.
+    </p>
+    <p>
+      You'll only need to do this once. After granting, this tab will close
+      automatically.
+    </p>
+    <button id="grant" class="primary">Grant microphone access</button>
+    <p id="status"></p>
+    <script src="permission.js"></script>
+  </body>
+</html>
